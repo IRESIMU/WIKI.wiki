@@ -1,3 +1,23 @@
 Simulate a network grid, composed of multiple cell (closely mimicking a real one) with the objective of limit the ingress of energy from non clean sources, and maximizing the usage of local produced one. As the need to create a Smart Grid to manage distributed energy resources is quite expensive, or many year long to came, and you already have localized production of energy.
 
 We need to be able to connect the major power user in a house (shower / heating / boiler / oven), and maybe a few outlet connected with regular high power usage (kettle ?)
+
+
+*********
+
+Note sfuse
+
+https://www.embedded.com/how-to-properly-authenticate-iot-device-identity/
+
+https://zitadel.com/blog/how-does-iot-authentication-work
+
+quindi utente X ha associato i device Y1 Y2 Y3
+
+questi comunicani con i vari nodi che gli viene detto di comunicare
+
+nel nostro caso avremo alcune operazioni come 
+
+energia emessa (produttori)  -> facile
+energia richiesta istantanea (prese per bollitori od altra roba che vorrebbe energia subito e non può aspettare)  -> facile legge l'assorbimento
+(sia a livello abitazione (può far comodo), che per alcuni device più potenti)
+energia immagazinata - disponibile ad immagazinare  (questa è la parte difficile che devi interoperare che macchine elettriche o altri sistemi di storage)
