@@ -5,6 +5,13 @@ We need to be able to connect the major power user in a house (shower / heating 
 # Ringsend
 https://dublininquirer.com/2022/01/12/ringsend-and-irishtown-chosen-as-city-s-first-decarbonising-zone/
 
+https://www.codema.ie/sec/meet-the-secs/dublin-city-secs/
+
+http://www.newsfour.ie/2020/05/ecology-i-mission-accomplished/
+
+https://www.seai.ie/case-studies/the-fair-play-cafe/
+
+https://www.codema.ie/images/uploads/docs/RISEC_Case_Study_Final.pdf
 
 *********
 
