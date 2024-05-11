@@ -2,6 +2,9 @@ Simulate a network grid, composed of multiple cell (closely mimicking a real one
 
 We need to be able to connect the major power user in a house (shower / heating / boiler / oven), and maybe a few outlet connected with regular high power usage (kettle ?)
 
+# Ringsend
+https://dublininquirer.com/2022/01/12/ringsend-and-irishtown-chosen-as-city-s-first-decarbonising-zone/
+
 
 *********
 
@@ -21,3 +24,7 @@ energia emessa (produttori)  -> facile
 energia richiesta istantanea (prese per bollitori od altra roba che vorrebbe energia subito e non può aspettare)  -> facile legge l'assorbimento
 (sia a livello abitazione (può far comodo), che per alcuni device più potenti)
 energia immagazinata - disponibile ad immagazinare  (questa è la parte difficile che devi interoperare che macchine elettriche o altri sistemi di storage)
+
+implementation in 
+
+https://github.com/RoyBellingan/dataSpace/wiki
