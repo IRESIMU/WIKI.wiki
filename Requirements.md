@@ -13,6 +13,11 @@ https://www.seai.ie/case-studies/the-fair-play-cafe/
 
 https://www.codema.ie/images/uploads/docs/RISEC_Case_Study_Final.pdf
 
+# IEE2030.5
+https://standards.ieee.org/ieee/2030.5/11216/
+
+https://en.wikipedia.org/wiki/IEEE_2030
+
 *********
 
 Note sfuse
