@@ -13,6 +13,9 @@ https://www.seai.ie/case-studies/the-fair-play-cafe/
 
 https://www.codema.ie/images/uploads/docs/RISEC_Case_Study_Final.pdf
 
+# DSS
+https://www.epri.com/pages/sa/opendss
+
 # IEE2030.5
 https://standards.ieee.org/ieee/2030.5/11216/
 
