@@ -9,3 +9,9 @@ https://www.fiware.org/marketplace/
 #the actual broker that receives the singnal and perform the events
 
 https://github.com/telefonicaid/fiware-orion
+
+# Can we use Fiware to replace the digital Spine
+
+No mention anywhere of geographical data.
+
+No mention anywhere of power, voltage, ampere, that is because is meant for home automation mostly. And works on the current state of a series of sensors
