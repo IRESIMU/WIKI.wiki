@@ -1,1 +1,1 @@
-x
+We want to try to use the [[FIWARE]] ecosystem to implement a basic structure.
