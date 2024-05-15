@@ -10,6 +10,10 @@ https://www.fiware.org/marketplace/
 
 https://github.com/telefonicaid/fiware-orion
 
+Documentation is missing -.-
+
+https://fiware-iotagent-json.readthedocs.io/operations.html
+
 # Can we use Fiware to replace the digital Spine
 
 No mention anywhere of geographical data.
