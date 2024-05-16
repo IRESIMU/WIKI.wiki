@@ -15,6 +15,11 @@ https://github.com/telefonicaid/fiware-orion
 https://github.com/smart-data-models/dataModel.Battery
 
 
+# Online access 
+Requested a user, let's hope
+
+https://cloud.lab.fiware.org/auth/login/?next=/
+
 # Can we use Fiware to replace the digital Spine
 
 No mention anywhere of geographical data.
