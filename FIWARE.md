@@ -10,9 +10,10 @@ https://www.fiware.org/marketplace/
 
 https://github.com/telefonicaid/fiware-orion
 
-Documentation is missing -.-
+#They accept the usage of those model!!!! very good
 
-https://fiware-iotagent-json.readthedocs.io/operations.html
+https://github.com/smart-data-models/dataModel.Battery
+
 
 # Can we use Fiware to replace the digital Spine
 
