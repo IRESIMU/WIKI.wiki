@@ -28,3 +28,7 @@ No mention anywhere of power, voltage, ampere, that is because is meant for home
 
 Their example are based on domotic 
 ![image](https://github.com/IRESIMU/WIKI/assets/368572/3527f4a4-7aa6-4868-8a64-c24cf47999e5)
+
+
+# Entity example
+[[Fiware Entity Example]]
