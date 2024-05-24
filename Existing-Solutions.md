@@ -1,5 +1,7 @@
 [[Existing Solutions/Energy Web]]
 
-[[FIWARE]]
+[[FIWARE]] mostly important for the smart data model link
 
-[[ENODE]]
+[[ENODE]] api bridge
+
+[[Smartcar]] api bridge for EV
