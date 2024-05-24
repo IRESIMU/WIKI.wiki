@@ -11,3 +11,5 @@
 https://www.high-mobility.com/car-api
 
 https://github.com/edent/Renault-Zoe-API
+
+https://github.com/edent/BMW-i-Remote
