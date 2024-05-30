@@ -1,0 +1,1 @@
+https://developer.tuya.com/en/docs/iot-device-dev/Wi-Fi-SDK-Demo-Plug?id=Kanqdahz5xj4b
