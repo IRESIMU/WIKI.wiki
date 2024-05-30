@@ -1,0 +1,1 @@
+Currently the tp-link Tapo smart home API is not public to end users, only to some TP-Link official partners like Alexa and Google.
