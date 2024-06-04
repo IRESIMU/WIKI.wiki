@@ -14,6 +14,8 @@ https://github.com/telefonicaid/fiware-orion
 
 https://github.com/smart-data-models/dataModel.Battery
 
+# VM Setup
+[[FIWARE VM Setup]]
 
 # Online access 
 Requested a user, let's hope
