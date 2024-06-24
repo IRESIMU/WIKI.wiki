@@ -1,4 +1,4 @@
-Enable query logging 
+## Enable query logging 
 ```
 use orion
 #switched to db orion
@@ -8,3 +8,10 @@ db.setProfilingLevel(2)
 db.system.profile.find().pretty()
 #clear
 db.system.profile.drop() #sic
+
+## Create DB
+```
+use orion
+db.entities.createIndex({ "_id.id": 1 })
+```
+
