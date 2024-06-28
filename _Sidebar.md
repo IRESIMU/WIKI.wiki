@@ -6,4 +6,4 @@
 
 [[Smart Devices Producers]]
 
-[[Power Consumption Dataset]]
+[[Power Dataset]]
