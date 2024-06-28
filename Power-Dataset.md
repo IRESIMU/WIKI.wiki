@@ -1,0 +1,7 @@
+https://www.kaggle.com/datasets/fedesoriano/electric-power-consumption 2017 power consumpion for a city in Morocco with 550K people.
+
+https://data.world/databeats/household-power-consumption 6 month of electric usage of an household and 2 year https://www.kaggle.com/datasets/uciml/electric-power-consumption-data-set
+
+https://data.london.gov.uk/dataset/smartmeter-energy-use-data-in-london-households this is a very important one contains over 5K household for around 3 year. 167milion rows of data, it could be interesting to see how a plain clickhouse based backend will ingest and work vs if fiware will even be able to do that...! 
+
+https://data.london.gov.uk/dataset/photovoltaic--pv--solar-panel-energy-generation-data 
