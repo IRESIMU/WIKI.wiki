@@ -2,8 +2,12 @@ https://www.home-assistant.io/integrations/alexa.intent/
 
 https://github.com/IRESIMU/WIKI/tree/main/Alexa
 
-Which devices are absorbing the most ?
+# Makes sense to exists
+* Do we have green energy excess ? (So I can decide to maybe turn on heating more etc)
 
-How charged is the battery in the house ?
+# Can be interesting to know but fundamentally useless
+* Which devices are absorbing the most ?
+(In theory if you get the consumption of the fridge for a day you can understand if is working fine or need to be replaced / fixed, but this is not really doable without many more info of the model, usage etc)
 
-Do we have green energy excess ? (So I can decide to maybe turn on heating more etc)
+* How charged is the battery in the house ?
+
