@@ -1,3 +1,7 @@
+https://www.home-assistant.io/integrations/alexa.intent/
+
+https://github.com/IRESIMU/WIKI/tree/main/Alexa
+
 Which devices are absorbing the most ?
 
 How charged is the battery in the house ?
