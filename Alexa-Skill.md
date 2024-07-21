@@ -6,4 +6,4 @@ Which devices are absorbing the most ?
 
 How charged is the battery in the house ?
 
-Do we have green energy excess ?
+Do we have green energy excess ? (So I can decide to maybe turn on heating more etc)
