@@ -11,6 +11,8 @@ https://github.com/IRESIMU/WIKI/tree/main/Alexa
 
 * How charged is the battery in the house ?
 
+* How much until battery is fully charged ?
+
 # Those can be done, but 99.999% are obvious choices so there is no really a reason not to do in auto
 * If energy is cheap charge the car, and related variation.
 
