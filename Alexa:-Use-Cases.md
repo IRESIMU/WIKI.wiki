@@ -1,3 +1,8 @@
+https://www.home-assistant.io/integrations/alexa.intent/
+
+https://github.com/IRESIMU/WIKI/tree/main/Alexa
+
+
 ### PowerPal Use Cases
 
 ### Use Case 1: Switching to the Optimal Smart Tariff with PowerPal
