@@ -20,7 +20,7 @@ Is basically an ad for bonkers.ie https://www.bonkers.ie/compare-gas-electricity
 
 ## Case 2 
 Is mostly similar with the number 4, the only difference is number 4 is "on" only during a peak demand and add the suggestion to reduce the heating / delay laundry. unused light is a generic reminder, you can not really know if they are used or not.
-Also will require to have a smart plug attached to almost everything. Else I do not know if the extra usage is the Oven on or something else.
+Also will require to have a smart plug attached to almost everything. Else I do not know if the extra usage is the Oven on or something else. IE if I start to boil water for the tea (1600Watt) I will receive a notification ? 
  
 ## Case 3
 Should be handled almost in auto, and in fact is handled in auto by most system, as you can not realistically ask a person to go charge the car, than a cloud pass by, request to disengage and put back after 8 minute!
