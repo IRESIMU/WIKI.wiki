@@ -2,6 +2,7 @@ https://www.home-assistant.io/integrations/alexa.intent/
 
 https://github.com/IRESIMU/WIKI/tree/main/Alexa
 
+[[Alexa: Use Cases - Roy's note]]
 
 ### PowerPal Use Cases
 
