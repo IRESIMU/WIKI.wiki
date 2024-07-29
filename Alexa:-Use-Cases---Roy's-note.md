@@ -9,6 +9,11 @@ And there are many other article on why Alexa is used at most as a overpriced bl
 
 Also if the video should last 2 minute, doing 4 use case is not realistic, I would say we can aim at doing 1 or 2
  
+# Limitation
+Is NOT possible for a skill to change the led color.
+
+Sending notification or in any way starting the interaction with the user is restricted to developer who have https://developer.amazon.com/en-US/docs/alexa/alexa-smart-properties/get-started.html
+
 
 ## General notes
 In general I do not think anyone will watch actively the Alexa led, and if you are not in the same room you will totally loose the notification / act when is too late ?
