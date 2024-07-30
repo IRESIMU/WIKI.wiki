@@ -1,3 +1,5 @@
+[Alexa: Use Cases](https://github.com/IRESIMU/WIKI/wiki/Alexa%3A-Use-Cases)
+
 ### Intro
 I understand is honestly difficult to find something that makes sense to do with a voice control -.-
 
