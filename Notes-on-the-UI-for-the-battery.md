@@ -14,9 +14,9 @@ If you want I will add in the UI the option, but I think anyone that uses it wil
 
 ## Self Supply
 ![self supply](https://github.com/user-attachments/assets/cebb8cf0-1e77-4a71-806d-83ef56b0c6b6)
-Is an intermediate between store energy during the night / daily excess from solar. So will combine the problem above with a new one:
+Is an intermediate between use and store daily excess from solar. So will combine the problem above with a new one:
 
-We are in Ireland! Is rare to have a full day of sunlight is SUMMER let alone in WINTER!
+We are in Ireland! Is rare to have a full day of sunlight in SUMMER let alone in WINTER!
 You will rarely charge fully the battery during the day.
 So might be better to have a certain MINIMUM charge during the night during the low rate, which especially during the winter might easily be 80% or even more, and maybe 60% during summer (of course if you have PV), of course in case you have Eolic those metric changes.
 
