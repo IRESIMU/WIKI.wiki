@@ -43,4 +43,11 @@ Option B)
 Those metric are intended to say when is ok to charge the battery ?
 
 Consequence: No one in his right mind would choose to charge the battery OUTSIDE the reduced night rate, just why ?
+![time of use](https://github.com/user-attachments/assets/b9fe8d39-d1d3-48d2-a8d1-d803696b5950)
+
+![self supply](https://github.com/user-attachments/assets/cebb8cf0-1e77-4a71-806d-83ef56b0c6b6)
+
+c
+![backup](https://github.com/user-attachments/assets/625ced7a-ad5b-4226-a6f0-282f2b9abff3)
+
 
