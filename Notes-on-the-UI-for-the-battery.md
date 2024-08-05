@@ -10,7 +10,7 @@ Not only, but the system must be able to work standalone (off grid mode), which 
 
 A gasoline generator will cost MUCH less and will last MUCH longer if this is the purpose.
 
-If you want I will add in the UI the option, but I think anyone that uses it will be UNINTENTIONALLY and in 90% of the case result in a product working not as the user expect it.
+If you want I will add in the UI the option, but I think anyone that uses it will be UNINTENTIONALLY and in 90% of the case result in a product working not as the user expect it. This will only generate problem and unhappy customer.
 
 ## Self Supply
 ![self supply](https://github.com/user-attachments/assets/cebb8cf0-1e77-4a71-806d-83ef56b0c6b6)
