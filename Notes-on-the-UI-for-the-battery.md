@@ -3,6 +3,8 @@ In the reference UI there are several option that have no reason to exist in a r
 The only right mode to use a battery is to charge during the night and eventually top off if there is excess solar or wind, and use as soon as possible to maximize it.
 
 ## Backup mode
+![backup](https://github.com/user-attachments/assets/625ced7a-ad5b-4226-a6f0-282f2b9abff3)
+
 No one in his right state of mind will spend 4000€ just to have a system that will provide a few hours of energy maybe once or twice per year.
 Not only, but the system must be able to work standalone (off grid mode), which will only make the system even more expensive.
 
@@ -11,6 +13,7 @@ A gasoline generator will cost MUCH less and will last MUCH longer if this is th
 If you want I will add in the UI the option, but I think anyone that uses it will be UNINTENTIONALLY and in 90% of the case result in a product working not as the user expect it.
 
 ## Self Supply
+![self supply](https://github.com/user-attachments/assets/cebb8cf0-1e77-4a71-806d-83ef56b0c6b6)
 Is an intermediate between store energy during the night / daily excess from solar. So will combine the problem above with a new one:
 
 We are in Ireland! Is rare to have a full day of sunlight is SUMMER let alone in WINTER!
@@ -22,6 +25,8 @@ So more than focusing on the min discharge, I will say the min CHARGE is what we
 Again and for the reason above I can not see a valid purpose to keep some charge left in case of blackout, which in this case will provide a few hours at most of energy.
 
 ## Time of Use
+![time of use](https://github.com/user-attachments/assets/b9fe8d39-d1d3-48d2-a8d1-d803696b5950)
+
 Why-the-dash ?
 
 This now has even more problem.
@@ -43,11 +48,9 @@ Option B)
 Those metric are intended to say when is ok to charge the battery ?
 
 Consequence: No one in his right mind would choose to charge the battery OUTSIDE the reduced night rate, just why ?
-![time of use](https://github.com/user-attachments/assets/b9fe8d39-d1d3-48d2-a8d1-d803696b5950)
 
-![self supply](https://github.com/user-attachments/assets/cebb8cf0-1e77-4a71-806d-83ef56b0c6b6)
 
-c
-![backup](https://github.com/user-attachments/assets/625ced7a-ad5b-4226-a6f0-282f2b9abff3)
+
+
 
 
