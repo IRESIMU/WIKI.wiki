@@ -1,4 +1,4 @@
-In the reference UI there are several option that have no reason to exist in a real product, as anything that is not the default will lead to sub-optimal usage. So it might be OK to have them behind a panel, but really no one should be use them, so there is no priority to make them work. Again, I can make them to show a nice panel full of button (but did we not said should be easy too ?), but they are nonsense and the only outcome of using them is pejorative.
+In the reference UI there are several option that have no reason to exist in a real product, as anything that is not the default will lead to sub-optimal usage. So, if we have the time and a valid case, might be OK to have them behind a panel, but really no one should use them, so there is no priority to make them work. Again, I can make them to show a nice panel full of button (but did we not said should be easy), but they are nonsense and the only outcome of using them is pejorative.
 
 The only right mode to use a battery is to charge during the night and eventually top off if there is excess solar or wind, and use as soon as possible to maximize it.
 
