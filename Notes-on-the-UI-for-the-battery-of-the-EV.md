@@ -18,7 +18,10 @@ The math is easy, a full charge of a 50Kw EV at a night rate of 0.18€ will cos
 
 We might consider a few option
 
-* Charge during the night yes or no (is possible they DO NOT have this option at all)
+* Charge ONLY during the night yes or no (is possible they DO NOT have this option at all)
+
+* **Of course if the above is ON we have to provide a SIMPLE way to say "no no just charge now I need it"**
+
 * Similar to battery we might want to charge during the night only until a certain % hoping that the solar might finish the rest, but taking into account that the car battery is MASSIVE and that a 3KwP solar will reasonable produce at most 15KWh (no you do not produce the peak power during morning and evening) we are looking at a max charge of 30% if ALL the energy of the PV is sent into the car...
 
 Also is important to remember that many people use the car during the day, and maybe they would prefer to have it charged in the morning, but this is just my impression and of this restricted elite called rest of the world.
