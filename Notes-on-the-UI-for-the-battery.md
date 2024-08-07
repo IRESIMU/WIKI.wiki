@@ -1,15 +1,13 @@
 In the reference UI there are several option that might lead to sub-optimal usage if not used carefully.
 
-So, if we have the time and a valid case, might be OK to have them behind a panel, but really no one should use them, so there is no priority to make them work. Again, I can make them to show a nice panel full of button (but did we not said should be easy), but they are nonsense and the only outcome of using them is pejorative.
-
-The only right mode to use a battery is to charge during the night (or any reduced rate) and eventually top off if there is excess solar or wind, and use as soon as possible to maximize it. (https://www.electricireland.ie/smart-meters/time-of-use#:~:text=Time%2Dof%2DUse%20)
+The only right mode to use a battery 99% of the times is to charge during the night (or any reduced rate) and eventually top off if there is excess solar or wind, and use as soon as possible to maximize it. (https://www.electricireland.ie/smart-meters/time-of-use#:~:text=Time%2Dof%2DUse%20)
 
 ## Backup mode
 ![backup](https://github.com/user-attachments/assets/625ced7a-ad5b-4226-a6f0-282f2b9abff3)
 
-This can be used, but ONLY if there is an imminent weather warning.
+This can be used, but ONLY if there is an imminent weather warning. And this is the only exception we are aware of.
 
-But a gasoline generator will cost MUCH less and will last MUCH longer if this is the ONLY purpose of the system.
+A gasoline generator will cost MUCH less and will last MUCH longer if this is the main purpose of the system.
 
 
 ## Self Supply
