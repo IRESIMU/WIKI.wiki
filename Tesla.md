@@ -1,0 +1,1 @@
+So overpriced is almost ludicrous at least 10K for a 14kWh battery pack and a 5kW inverter
