@@ -1,5 +1,14 @@
 https://developers.enode.com/api/reference
 
+= Inverter =
+
+The communication we can have from the inverter are READ ONLY, and looks like they DO NOT support grid following, battery storage, use them etc, they ONLY return the power produced, which we do very low.
+
+https://developers.enode.com/api/reference#listUserInverters
+
+The mention of schedule, and more rich command set is only available for EV charger and HVAC
+
+= Notes =
 The idea is to have them be able to connect to our aggregator (or maybe directly to the device in the house ? but can a device communicate with multiple system ?)
 
 
