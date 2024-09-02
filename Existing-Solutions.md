@@ -4,6 +4,8 @@ https://emoncms.org/
 
 Home Assistant
 
+https://octopus.energy/smart/agile/
+
 ## Api Bridge for EV
 
 [[ENODE]] api bridge
