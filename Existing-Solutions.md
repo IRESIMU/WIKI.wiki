@@ -2,6 +2,8 @@ https://solar-assistant.io/
 
 https://emoncms.org/
 
+Home Assistant
+
 ## Api Bridge for EV
 
 [[ENODE]] api bridge
