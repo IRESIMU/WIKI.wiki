@@ -1,0 +1,11 @@
+= Write API=
+Protocol is partially reverse engineered https://github.com/twonk/MyEnergi-App-Api
+
+It is of course unthinkable to produce anything with something that can change overnight and not well documented.
+
+Those api are also considered "premium" and subject to a monthly charge for supposed "development".
+
+=Read only API=
+Ok to drag a few nice graph, but ultimately useless without the ability to control from remote.
+
+https://support.myenergi.com/hc/en-gb/articles/4404522743313-myenergi-API#h_01GZEF0KSVK5WCF0CDJ99C4XN1
