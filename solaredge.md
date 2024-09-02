@@ -1,0 +1,1 @@
+Mostly large scale devices, smallest one is for 11Kw solar!
