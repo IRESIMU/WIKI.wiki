@@ -1,6 +1,4 @@
-[[Existing Solutions/Energy Web]]
-
-[[FIWARE]] mostly important for the smart data model link
+https://solar-assistant.io/
 
 ## Api Bridge for EV
 
