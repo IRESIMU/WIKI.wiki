@@ -1,5 +1,7 @@
 https://solar-assistant.io/
 
+https://emoncms.org/
+
 ## Api Bridge for EV
 
 [[ENODE]] api bridge
