@@ -1,0 +1,14 @@
+There are READ ONLY web api, the ability to edit LOOKS LIKE is locked behind a phisical device like a https://www.victronenergy.com/live/venus-os:start https://nocache.victronenergy.com/communication-centres/cerbo-gx which cost around 250€ and LOOKS like requires a specific application to be use and looks more like a puzzle game than something usable for practical purpose...
+
+
+On the VRM Portal, go to Device List, and scroll to the bottom to find the Remote VEConfigure button on the VRM Portal
+Click the button and wait
+
+The system starts with reading all the settings of each inverter/charger in the system. This takes approximately 85 seconds per unit; and in case [VEConfigure Assistants](https://www.victronenergy.com/live/assistants:start) are used; ten it will take longer: writing an Assistants takes anything between a few and 40 seconds per unit.
+
+Once all data has been gathered; its compiled into a file and uploaded to your computer.
+
+Download/save the .RSVC file to your computers downloads folder - do not 'open in VEConfigure' from your browser.
+Modify the configuration by opening the downloaded .RSVC file in VEConfigure.
+Save the file using the Close button in VEConfigure on the upper right. You will be asked if you wish to save the changes. Changes can be saved to both the .RVSC file, and also to another seperate .VSC file.
+Be Aware - You can only upload the .RVSC file when using Remote VEConfigure. If the file is saved via the File, Save As menu, instead of closing VEConfigure and confirming the changes, it will save to a new .VSC file. This file can be opened, adjusted, and used to update locally with an MK3 adapter, but it cannot be uploaded to update a remote unit. You must use the .RVSC file downloaded from the system that you intend to change the settings of, and then upload that same file once changes are made.
