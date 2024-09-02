@@ -2,6 +2,8 @@ https://www.youtube.com/watch?v=vmeEd2ljXtQ
 
 https://github.com/jmccrohan/pysolarmanv5
 
-Looks like is running using MQTT, the Solis APP is not suitable to control it.
+Looks like is running using MQTT, so fully open protocol that we can easily use.
 
-It MIGHT be possible to run this from remote.
+The Solis APP is not suitable to control it but we do not care much about it.
+
+It MIGHT be possible to run this FULLY from remote. 
