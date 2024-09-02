@@ -11,3 +11,9 @@
 [[SMA]]
 
 [[goodwe]]
+
+[[Sungrow]] (only large system, no house scale device)
+
+[[solaredge]]
+
+[[growatt]]
