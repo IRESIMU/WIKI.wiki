@@ -1,3 +1,9 @@
+=Hardware=
+https://thepowerstore.ie/products/multiplus-ii?variant=41789757718678
+
+It does what we need, a bit too powerfull the battery inverter but is doable, to comunicate it requires an additional 200€ device!
+
+=Software=
 There are READ ONLY web api, the ability to edit LOOKS LIKE is locked behind a phisical device like a https://www.victronenergy.com/live/venus-os:start https://nocache.victronenergy.com/communication-centres/cerbo-gx which cost around 250€ and LOOKS like requires a specific application and feels a bit clunky...
 
 
