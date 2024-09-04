@@ -9,9 +9,8 @@ Also the following problem need to be adressed:
 ;How do you sync a certain device / account to the actual user ? 
 :My "best" idea is the following: you have a section in the powerpal website with a code to read to alexa, so we can associate the device to a user.
 
-
- 
-
 [[Alexa Api]]
+
 [[Alexa: Use Cases]]
+
 [[Alexa: Use Cases Roy's note]]
