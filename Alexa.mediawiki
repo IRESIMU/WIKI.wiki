@@ -1,0 +1,17 @@
+Alexa is a dying project, there has been already massive layoff in the department, it is in loss by years, and the quality has been greatly reduced as reported by many many user, also support is many times lacking, not even answering to email, when you receive an email it might also point to link no longer working.
+
+The official example might not work and send a generic error 500. (it totally happens when trying to send a broadcast message for example)
+
+I strongly encourage to not spend more time on this topic. They are just soft killing it.
+
+Also the following problem need to be adressed:
+
+;How do you sync a certain device / account to the actual user ? 
+:My "best" idea is the following: you have a section in the powerpal website with a code to read to alexa, so we can associate the device to a user.
+
+
+ 
+
+[[Alexa Api]]
+[[Alexa: Use Cases]]
+[[Alexa: Use Cases Roy's note]]
