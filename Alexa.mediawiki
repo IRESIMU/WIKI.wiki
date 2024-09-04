@@ -2,12 +2,14 @@ Alexa is a dying project, there has been already massive layoff in the departmen
 
 The official example might not work and send a generic error 500. (it totally happens when trying to send a broadcast message for example)
 
+Same for the example to send notification, I invested a good few days trying to make it work, but still nothing, he just claims I have not enabled to send notifications.
+
 I strongly encourage to not spend more time on this topic. They are just soft killing it.
 
-Also the following problem need to be adressed:
+Also the following problem need to be addressed:
 
 ;How do you sync a certain device / account to the actual user ? 
-:My "best" idea is the following: you have a section in the powerpal website with a code to read to alexa, so we can associate the device to a user.
+:My "best" idea is the following: you have a section in the PowerPal website with a code to read to alexa, so we can associate the device to a user.
 
 [[Alexa Api]]
 
