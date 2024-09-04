@@ -13,6 +13,12 @@ Also the following problem need to be addressed:
 
 And all of this effort to send a double notification to a user, that has also this notification already in his phone, that has to be in the same room of such device.
 
+Double notification that will introduce an additional problem, 
+* do we send first the Alexa one and say in 30 second you will receive a note on the phone about an upcoming event ?
+* do we send the Alexa notification in case the user did not check the phone in say X minute ?
+
+Also look like is NOT possible to revoke such notification, so if the user is outside the house, we send the notification, when the user goes back home it has to listen to a notification that is not longer usable. Waste of time.
+
 [[Alexa Api]]
 
 [[Alexa: Use Cases]]
