@@ -11,6 +11,8 @@ Also the following problem need to be addressed:
 ;How do you sync a certain device / account to the actual user ? 
 :My "best" idea is the following: you have a section in the PowerPal website with a code to read to alexa, so we can associate the device to a user.
 
+And all of this effort to send a double notification to a user, that has also this notification already in his phone, that has to be in the same room of such device.
+
 [[Alexa Api]]
 
 [[Alexa: Use Cases]]
